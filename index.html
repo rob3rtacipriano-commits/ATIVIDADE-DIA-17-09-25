@@ -2,11 +2,45 @@
 <html lang="pt-br">
 <head>
  <meta charset="UTF-8">
- <title>Muda Texto</title>
+ <meta name="viewport" content="width=device-width, initialscale=1.0">
+ <title>Calculadora de IMC</title>
+ <style>
+ body {
+ font-family: Arial, sans-serif;
+ padding: 20px;
+ text-align: center;
+ }
+ input {
+ margin: 5px;
+ padding: 8px;
+ font-size: 16px;
+ }
+ button {
+ padding: 10px 15px;
+ font-size: 16px;
+ cursor: pointer;
+ }
+ #resultado {
+ margin-top: 20px;
+ font-size: 1.2em;
+ font-weight: bold;
+ }
+ </style>
 </head>
 <body>
- <p id="paragrafo">Olá, eu sou um texto!</p>
- <button id="mudar-texto">Mudar Texto</button>
+ <h1>Calculadora de IMC</h1>
+ <div>
+ <label for="peso">Peso (kg):</label>
+ <input type="number" id="peso" placeholder="Ex: 70">
+ </div>
+ <div>
+ <label for="altura">Altura (cm):</label>
+ <input type="number" id="altura" placeholder="Ex: 175">
+ </div>
+
+ <button id="calcular">Calcular IMC</button>
+
+ <p id="resultado"></p>
  <script src="script.js"></script>
 </body>
 </html>
